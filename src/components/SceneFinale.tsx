@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { Confetti } from './Confetti';
 import { VirtualCandle } from './VirtualCandle';
-import { PreRecordedAudio } from './PreRecordedAudio';
 
 export type SceneFinaleProps = {
   title: string;
@@ -33,9 +32,6 @@ export function SceneFinale({
       <Confetti active={confetti} />
       <div className="candle-section" aria-hidden="true">
         <VirtualCandle />
-      </div>
-      <div className="voice-section" aria-label="Voice message from Gideon">
-        <PreRecordedAudio />
       </div>
       <div className="button-row finale-actions">
         <button
