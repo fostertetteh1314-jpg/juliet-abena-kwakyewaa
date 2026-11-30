@@ -34,7 +34,7 @@ export function SceneFinale({
       <div className="candle-section" aria-hidden="true">
         <VirtualCandle />
       </div>
-      <div className="voice-section" aria-label="Voice message from Foster">
+      <div className="voice-section" aria-label="Voice message from Gideon">
         <PreRecordedAudio />
       </div>
       <div className="button-row finale-actions">

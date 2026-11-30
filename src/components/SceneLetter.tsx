@@ -10,7 +10,7 @@ export function SceneLetter({ letter, signature, onNext }: SceneLetterProps) {
   const [opened, setOpened] = useState(false);
 
   return (
-    <section className="stage" aria-label="Letter from Foster">
+    <section className="stage" aria-label="Letter from Gideon">
       <p className="kicker">Something from the Heart</p>
       <p className="subtitle">There's something I really want you to know…</p>
 
@@ -41,7 +41,7 @@ export function SceneLetter({ letter, signature, onNext }: SceneLetterProps) {
 
       {!opened ? (
         <p className="body-text" style={{ marginTop: 6 }}>
-          Tap the envelope to read Foster's letter.
+          Tap the envelope to read Gideon's letter.
         </p>
       ) : (
         <div className="continue-wrapper">

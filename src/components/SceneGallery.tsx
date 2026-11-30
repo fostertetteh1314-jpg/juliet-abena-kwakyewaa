@@ -30,11 +30,11 @@ export function SceneGallery({ photos, onNext }: SceneGalleryProps) {
             🤍
           </span>
           <p>
-            Add Priscilla's photos to public/media/photos to see them here.
+            Add Juliet's photos to public/media/photos to see them here.
           </p>
         </div>
       ) : (
-        <div className="gallery" role="grid" aria-label="Gallery of Priscilla's photos">
+        <div className="gallery" role="grid" aria-label="Gallery of Juliet's photos">
           {photos.map((photo, i) => (
             <div
               key={i}

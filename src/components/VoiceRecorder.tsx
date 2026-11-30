@@ -105,7 +105,7 @@ export function VoiceRecorder() {
     <button
       className="button"
       onClick={start}
-      aria-label="Record a voice message for Priscilla"
+      aria-label="Record a voice message for Juliet"
     >
       🎙 Record a voice message
     </button>

@@ -22,7 +22,7 @@ export function SceneVideo({ videos, onNext }: SceneVideoProps) {
             🎬
           </span>
           <p>
-            Add Priscilla's videos to public/media/videos to see them here.
+            Add Juliet's videos to public/media/videos to see them here.
           </p>
         </div>
       ) : (

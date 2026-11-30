@@ -64,9 +64,9 @@ export function PreRecordedAudio() {
     <button
       className="button secondary"
       onClick={toggle}
-      aria-label={playing ? "Pause voice message" : "Play voice message from Foster"}
+      aria-label={playing ? "Pause voice message" : "Play voice message from Gideon"}
       aria-pressed={playing}
-      title={playing ? "Pause voice message" : "Play voice message from Foster"}
+      title={playing ? "Pause voice message" : "Play voice message from Gideon"}
     >
       {playing ? "⏸ Pause Voice Message" : "▶ Play Voice Message"}
     </button>

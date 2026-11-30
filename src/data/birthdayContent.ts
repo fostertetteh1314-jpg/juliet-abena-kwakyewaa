@@ -1,21 +1,21 @@
 export const birthdayContent = {
-  recipient: "Priscilla Barfo",
-  sender: "Foster",
+  recipient: "Juliet Abena Kwakyewaa",
+  sender: "Gideon",
   birthdayDate: "October 30, 2026",
 
-  browserTitle: "A Birthday Surprise for Priscilla Barfo",
+  browserTitle: "A Birthday Surprise for Juliet Abena Kwakyewaa",
 
   invitation: {
     kicker: "A LITTLE SOMETHING, MADE JUST FOR YOU",
-    title: "For Priscilla Barfo",
+    title: "For Juliet Abena Kwakyewaa",
     subtitle: "Today, the world celebrates someone special.",
     date: "OCTOBER 30, 2026",
-    body: "Hey Priscilla, I made something for you. Take a little moment for yourself and open this.",
+    body: "Hey Juliet, I made something for you. Take a little moment for yourself and open this.",
     button: "Open Your Birthday Surprise",
   },
 
   birthday: {
-    title: "Happy Birthday, Priscilla!",
+    title: "Happy Birthday, Juliet!",
     body:
       "Today isn't just about another year. It's about celebrating your life, your journey, your beautiful potential, and all the wonderful things still waiting for you.",
   },
@@ -35,11 +35,11 @@ export const birthdayContent = {
   letter: {
     kicker: "Something from the Heart",
     intro: "There's something I really want you to know…",
-    title: "A letter for Priscilla",
-    writtenBy: "Written with love, from Foster.",
-    body: `To Priscilla, on your special day ❤️
+    title: "A letter for Juliet",
+    writtenBy: "Written with love, from Gideon.",
+    body: `To Juliet, on your special day ❤️
 
-Happy birthday, Priscilla Barfo! 🎂❤️
+Happy birthday, Juliet Abena Kwakyewaa! 🎂❤️
 
 Today, I just want to remind you how special you are and how much I genuinely wish the very best for you in this life.
 
@@ -51,31 +51,31 @@ I hope you never have to settle for less than the beautiful life you deserve. Ma
 
 And whenever life feels uncertain, I hope you remember that your story is still unfolding. There are beautiful places you haven't been, wonderful things you haven't experienced, and achievements you haven't even imagined yet.
 
-I'm genuinely wishing you the best of life, Priscilla. More happiness, more progress, more beautiful memories, more answered prayers, and more reasons to smile. May this new chapter be kinder to you, richer in blessings, and filled with moments that remind you how beautiful life can be.
+I'm genuinely wishing you the best of life, Juliet. More happiness, more progress, more beautiful memories, more answered prayers, and more reasons to smile. May this new chapter be kinder to you, richer in blessings, and filled with moments that remind you how beautiful life can be.
 
 I made this little surprise because I wanted your birthday to have something a little different — something you could look back on and smile about.
 
 Thank you for being someone worth celebrating. Never stop believing in yourself, never stop growing, and never forget that your life has so much potential.
 
-Happy birthday once again, Priscilla. May the years ahead be among the most beautiful chapters of your life. ❤️
+Happy birthday once again, Juliet. May the years ahead be among the most beautiful chapters of your life. ❤️
 
 With lots of love and the very best wishes,
 
-Foster 🤍`,
+Gideon 🤍`,
   },
 
   secret: {
     kicker: "One More Thing…",
     body:
-      "Priscilla, no matter what life brings, I hope you always remember that there are beautiful things ahead of you. Keep believing in yourself, keep becoming the person you dream of being, and never stop making room for happiness. The world still has so much goodness waiting for you. ❤️",
+      "Juliet, no matter what life brings, I hope you always remember that there are beautiful things ahead of you. Keep believing in yourself, keep becoming the person you dream of being, and never stop making room for happiness. The world still has so much goodness waiting for you. ❤️",
     button: "Reveal the Message",
   },
 
   finale: {
-    title: "Happy Birthday, Priscilla Barfo!",
+    title: "Happy Birthday, Juliet Abena Kwakyewaa!",
     body:
       "May this new chapter bring you genuine happiness, beautiful opportunities, answered prayers, personal growth, and countless reasons to smile.",
-    signature: "With lots of love and the very best wishes, Foster 🤍",
+    signature: "With lots of love and the very best wishes, Gideon 🤍",
     confettiButton: "Send Confetti ✨",
     replayButton: "Replay the Surprise",
   },

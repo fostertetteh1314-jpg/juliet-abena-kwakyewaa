@@ -5,7 +5,7 @@ export type SceneBirthdayProps = {
 export function SceneBirthday({ onNext }: SceneBirthdayProps) {
   return (
     <section className="stage" aria-label="Birthday introduction">
-      <h1 className="title">Happy Birthday, Priscilla!</h1>
+      <h1 className="title">Happy Birthday, Juliet!</h1>
       <p className="body-text">
         Today isn't just about another year. It's about celebrating your life,
         your journey, your beautiful potential, and all the wonderful things
