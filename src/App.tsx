@@ -4,7 +4,6 @@ import { mediaManifest } from './data/mediaManifest';
 import { SceneInvitation } from './components/SceneInvitation';
 import { SceneBirthday } from './components/SceneBirthday';
 import { SceneGallery } from './components/SceneGallery';
-import { SceneVideo } from './components/SceneVideo';
 import { SceneLetter } from './components/SceneLetter';
 import { SceneSecret } from './components/SceneSecret';
 import { SceneFinale } from './components/SceneFinale';
@@ -51,12 +50,6 @@ function App() {
       {scene === 'gallery' && (
         <SceneGallery
           photos={mediaManifest.photos}
-          onNext={() => next('video')}
-        />
-      )}
-      {scene === 'video' && (
-        <SceneVideo
-          videos={mediaManifest.videos}
           onNext={() => next('letter')}
         />
       )}

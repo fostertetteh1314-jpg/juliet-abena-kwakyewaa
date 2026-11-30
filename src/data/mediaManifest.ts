@@ -3,42 +3,16 @@ export type Photo = {
   alt: string;
 };
 
-export type Video = {
-  src: string;
-  poster: string;
-  alt: string;
-};
-
 export const mediaManifest = {
   photos: [
-    { src: "/media/photos/photo_2026-10-28_20-26-40.jpg", alt: "Juliet Abena Kwakyewaa" },
-    { src: "/media/photos/photo_2026-10-28_20-30-34.jpg", alt: "Juliet Abena Kwakyewaa" },
-    { src: "/media/photos/photo_2026-10-28_20-30-38.jpg", alt: "Juliet Abena Kwakyewaa" },
-    { src: "/media/photos/photo_2026-10-28_20-30-44.jpg", alt: "Juliet Abena Kwakyewaa" },
-    { src: "/media/photos/photo_2026-10-28_20-30-49.jpg", alt: "Juliet Abena Kwakyewaa" },
-    { src: "/media/photos/photo_2026-10-28_20-30-53.jpg", alt: "Juliet Abena Kwakyewaa" },
-    { src: "/media/photos/photo_2026-10-28_20-30-58.jpg", alt: "Juliet Abena Kwakyewaa" },
-    { src: "/media/photos/photo_2026-10-28_20-31-43.jpg", alt: "Juliet Abena Kwakyewaa" },
-  ],
-  videos: [
-    {
-      src: "/media/videos/video_2026-10-28_20-31-04.mp4",
-      poster: "/media/photos/photo_2026-10-28_20-31-43.jpg",
-      alt: "Juliet Abena Kwakyewaa",
-    },
-    {
-      src: "/media/videos/video_2026-10-28_22-14-06.mp4",
-      poster: "/media/photos/photo_2026-10-28_20-30-44.jpg",
-      alt: "Juliet Abena Kwakyewaa",
-    },
-    {
-      src: "/media/videos/video_2026-10-28_22-14-47.mp4",
-      poster: "/media/photos/photo_2026-10-28_20-30-58.jpg",
-      alt: "Juliet Abena Kwakyewaa",
-    },
+    { src: "/media/photos/photo_2026-11-30_21-22-17.jpg", alt: "Juliet Abena Kwakyewaa" },
+    { src: "/media/photos/photo_2026-11-30_21-22-22.jpg", alt: "Juliet Abena Kwakyewaa" },
+    { src: "/media/photos/photo_2026-11-30_21-22-25.jpg", alt: "Juliet Abena Kwakyewaa" },
+    { src: "/media/photos/photo_2026-11-30_21-22-30.jpg", alt: "Juliet Abena Kwakyewaa" },
+    { src: "/media/photos/photo_2026-11-30_21-22-33.jpg", alt: "Juliet Abena Kwakyewaa" },
   ],
   audio: "/media/audio/birthday-music.mp3",
 };
 
 export const PLACEHOLDER_NOTICE =
-  "Real photos and videos have not been added yet. Replace the placeholder files in public/media with Juliet's real media.";
+  "Real photos have not been added yet. Replace the placeholder files in public/media with Juliet's real media.";
