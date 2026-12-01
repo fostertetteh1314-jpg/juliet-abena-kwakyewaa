@@ -9,6 +9,7 @@ export function SceneInvitation({ onOpen }: SceneInvitationProps) {
       <h1 className="title">For Juliet Abena Kwakyewaa</h1>
       <p className="nickname" aria-hidden="true">dzigbordi 🤍</p>
       <p className="subtitle">Today, the world celebrates someone special.</p>
+      <p className="date">1st December 2026</p>
       <p className="body-text">
         Hey Juliet, I made something for you. Take a little moment for
         yourself and open this.
