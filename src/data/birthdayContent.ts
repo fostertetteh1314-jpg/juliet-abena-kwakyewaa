@@ -1,7 +1,7 @@
 export const birthdayContent = {
   recipient: "Juliet Abena Kwakyewaa",
   sender: "Gideon",
-  birthdayDate: "October 30, 2026",
+  birthdayDate: "December 1, 2026",
 
   browserTitle: "A Birthday Surprise for Juliet Abena Kwakyewaa",
 
@@ -9,7 +9,7 @@ export const birthdayContent = {
     kicker: "A LITTLE SOMETHING, MADE JUST FOR YOU",
     title: "For Juliet Abena Kwakyewaa",
     subtitle: "Today, the world celebrates someone special.",
-    date: "OCTOBER 30, 2026",
+    date: "DECEMBER 1, 2026",
     body: "Hey Juliet, I made something for you. Take a little moment for yourself and open this.",
     button: "Open Your Birthday Surprise",
   },
